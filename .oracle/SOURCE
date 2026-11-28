@@ -1,0 +1,4 @@
+upstream: https://github.com/metrics-rs/metrics
+commit: 0dc3a2f4937cc6f44a761db378df5fb858e8147c
+license: MIT
+Unmodified snapshot except that .github/workflows was emptied and .github/dependabot.yml was removed (so Dependabot does not open PRs in the sandbox).
